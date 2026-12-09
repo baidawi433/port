@@ -1,0 +1,111 @@
+/* ===================== TABLET ===================== */
+@media (max-width: 1024px) {
+  .hero__desc {
+    max-width: 380px;
+  }
+}
+
+/* ===================== MOBILE NAV SWITCH ===================== */
+@media (max-width: 768px) {
+  .nav__links {
+    display: none;
+  }
+
+  .nav__menu-toggle {
+    display: flex;
+  }
+
+  .hero {
+    padding-top: calc(var(--nav-height) + var(--space-md));
+    justify-content: flex-start;
+  }
+
+  .hero__scroll {
+    bottom: var(--space-md);
+  }
+
+  .hero__media-overlay {
+    background: linear-gradient(
+      180deg,
+      rgba(10, 10, 10, 0.45) 0%,
+      rgba(10, 10, 10, 0.7) 55%,
+      rgba(10, 10, 10, 0.92) 100%
+    );
+  }
+
+  .section-label {
+    padding-top: var(--space-md);
+  }
+
+  .work__list {
+    gap: var(--space-lg);
+    padding-top: var(--space-md);
+  }
+
+  .work__item-row {
+    grid-template-columns: auto 1fr;
+    grid-template-areas:
+      "number title"
+      "category year";
+    row-gap: var(--space-xs);
+  }
+
+  .work__item-number { grid-area: number; }
+  .work__item-title { grid-area: title; }
+  .work__item-category { grid-area: category; }
+  .work__item-year { grid-area: year; justify-self: end; }
+
+  .about__grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
+  }
+
+  .contact {
+    min-height: auto;
+    padding-top: var(--space-lg);
+    padding-bottom: var(--space-lg);
+  }
+
+  .contact__list {
+    margin-top: var(--space-lg);
+  }
+
+  .contact__link {
+    padding: var(--space-md) 0;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.35em;
+  }
+
+  .final-cta {
+    padding: var(--space-lg) var(--container-padding);
+  }
+
+  .back-to-top {
+    padding: 1.1em 2em;
+  }
+
+  .site-footer {
+    flex-direction: column;
+    gap: var(--space-xs);
+    align-items: flex-start;
+  }
+}
+
+/* ===================== SMALL MOBILE ===================== */
+@media (max-width: 414px) {
+  :root {
+    --container-padding: 1.25rem;
+  }
+
+  .hero__desc {
+    max-width: 100%;
+  }
+}
+
+/* Guard against any accidental horizontal scroll on very narrow devices */
+@media (max-width: 320px) {
+  .hero__title {
+    letter-spacing: -0.01em;
+  }
+}

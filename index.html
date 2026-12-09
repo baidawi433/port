@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>AHMAD BAIDAWI — Creative Developer Portfolio</title>
+  <meta name="description" content="YOUR NAME is a creative developer and designer building interactive digital experiences." />
+  <meta name="theme-color" content="#0A0A0A" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="YOUR NAME — Creative Developer" />
+  <meta property="og:description" content="Interactive portfolio showcasing selected work in web and creative development." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/assets/images/hero-fallback.svg" />
+  <!-- Most social platforms don't render SVG previews — swap this for a real PNG/JPG (1200x630) once you have final hero art -->
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="YOUR NAME — Creative Developer" />
+  <meta name="twitter:description" content="Interactive portfolio showcasing selected work in web and creative development." />
+
+  <meta name="robots" content="index, follow" />
+  <!-- Add a real <link rel="canonical" href="..."> once this is deployed to a domain -->
+
+  <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Neue+Montreal:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheets are imported inside src/main.js so Vite bundles
+       and optimizes them correctly for both dev and production. -->
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <!-- PRELOADER -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__label">MY PORTFOLIO</div>
+    <div class="preloader__count"><span id="preloaderCount">0</span>%</div>
+  </div>
+
+  <!-- CUSTOM CURSOR (desktop only, injected via JS) -->
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <span class="cursor__label"></span>
+  </div>
+
+  <!-- NAVIGATION -->
+  <header class="nav" id="nav">
+    <a href="#hero" class="nav__logo">AHMAD BAIDAWI</a>
+
+    <nav class="nav__links" aria-label="Primary navigation">
+      <a href="#work" data-cursor-hover>WORK</a>
+      <a href="#about" data-cursor-hover>ABOUT</a>
+      <a href="#contact" data-cursor-hover>CONTACT</a>
+    </nav>
+
+    <button class="nav__menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#work">WORK</a>
+    <a href="#about">ABOUT</a>
+    <a href="#contact">CONTACT</a>
+  </div>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+
+      <div class="hero__media" data-hero-media data-cursor-view="EXPLORE">
+        <img
+          class="hero__media-img"
+          src="/assets/images/hero-fallback.svg"
+          alt=""
+          role="presentation"
+          loading="eager"
+          decoding="async"
+          fetchpriority="high"
+        />
+        <!--
+          Optional video background. Uncomment and point `src` at a
+          real file to use it — keep it short, muted, and compressed.
+          <video class="hero__media-video" autoplay muted loop playsinline
+                 poster="/assets/images/hero-fallback.svg">
+            <source src="/assets/videos/hero-bg.mp4" type="video/mp4" />
+          </video>
+        -->
+        <div class="hero__media-overlay"></div>
+      </div>
+
+      <div class="hero__inner">
+        <h1 class="hero__title">
+          <span class="hero__line" data-line>
+            <span class="hero__word">CREATIVE</span>
+          </span>
+          <span class="hero__line" data-line>
+            <span class="hero__word">DEVELOPER</span>
+          </span>
+        </h1>
+
+        <p class="hero__desc" data-hero-desc>
+          AHMAD BAIDAWI — designer and builder crafting interactive
+          digital experiences with intention and care.
+        </p>
+      </div>
+
+      <div class="hero__scroll" data-hero-scroll>
+        <span>SCROLL</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- WORK (placeholder, built in Batch 3) -->
+    <section class="work" id="work">
+      <div class="section-label">SELECTED WORK</div>
+      <div class="work__list" id="workList"></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+      <div class="section-label" data-reveal-label>ABOUT</div>
+
+      <div class="about__statement">
+        <h2 class="about__heading" data-about-heading>
+          <span class="about__line" data-line><span class="about__word">I BUILD</span></span>
+          <span class="about__line" data-line><span class="about__word">DIGITAL EXPERIENCES</span></span>
+          <span class="about__line" data-line><span class="about__word">THAT FEEL</span></span>
+          <span class="about__line" data-line><span class="about__word about__word--accent">ALIVE.</span></span>
+        </h2>
+
+        <p class="about__desc" data-reveal>
+          AHMAD BAIDAWI — a short bio placeholder. Replace this with a
+          real one or two sentences about your background and what
+          you care about as a developer and designer.
+        </p>
+      </div>
+
+      <div class="about__grid">
+        <div class="about__col" data-reveal>
+          <h3 class="content-heading" id="skillsHeading">SKILLS</h3>
+          <div class="skills__groups" id="skillsList" aria-labelledby="skillsHeading"></div>
+        </div>
+
+        <div class="about__col" data-reveal>
+          <h3 class="content-heading" id="whatIDoHeading">WHAT I DO</h3>
+          <ul class="whatido__list" id="whatIDoList" aria-labelledby="whatIDoHeading"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <div class="section-label" data-reveal-label>CONTACT</div>
+
+      <h2 class="contact__heading" data-contact-heading>
+        <span class="contact__line" data-line><span class="contact__word">LET'S</span></span>
+        <span class="contact__line" data-line><span class="contact__word">CREATE</span></span>
+        <span class="contact__line" data-line><span class="contact__word">SOMETHING</span></span>
+        <span class="contact__line" data-line><span class="contact__word">GREAT.</span></span>
+      </h2>
+
+      <ul class="contact__list" id="contactLinks" aria-label="Contact links"></ul>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="final-cta">
+      <p class="final-cta__text" data-reveal>THANKS FOR SCROLLING.</p>
+      <button class="back-to-top" id="backToTop" data-cursor-hover data-reveal aria-label="Back to top">
+        BACK TO TOP
+      </button>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <span>AHMAD BAIDAWI &copy; <span id="footerYear"></span></span>
+    <span>Built with GSAP</span>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

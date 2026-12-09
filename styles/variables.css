@@ -1,0 +1,38 @@
+:root {
+  /* COLOR SYSTEM */
+  --color-bg: #0a0a0a;
+  --color-text: #f5f5f5;
+  --color-muted: #9a9a9a;
+  --color-accent: #ffffff;
+  --color-border: rgba(245, 245, 245, 0.12);
+
+  /* TYPOGRAPHY */
+  --font-display: "Neue Montreal", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Inter", "Helvetica Neue", Arial, sans-serif;
+
+  --fs-hero: clamp(3.2rem, 10vw, 9rem);
+  --fs-h2: clamp(2rem, 5vw, 4.5rem);
+  --fs-body: clamp(0.95rem, 1.1vw, 1.15rem);
+  --fs-small: clamp(0.75rem, 0.9vw, 0.9rem);
+
+  /* SPACING */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 2rem;
+  --space-lg: 4rem;
+  --space-xl: 8rem;
+
+  /* LAYOUT */
+  --nav-height: 88px;
+  --container-padding: clamp(1.25rem, 4vw, 3rem);
+
+  /* MOTION */
+  --ease-default: cubic-bezier(0.65, 0, 0.35, 1);
+  --duration-transition: 700ms;
+
+  /* Z-INDEX */
+  --z-preloader: 100;
+  --z-cursor: 90;
+  --z-nav: 80;
+  --z-mobile-menu: 85;
+}
